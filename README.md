@@ -1,155 +1,198 @@
 
-<!-- ================= HEADER ================= -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F3B68,100:0284C7&height=220&section=header&text=PRATIK%20NAGRIK&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=ASPIRING%20DEVOPS%20ENGINEER&descSize=18&descAlignY=58&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0C4A6E,100:0284C7&height=210&section=header&text=PRATIK%20NAGRIK&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=ASPIRING%20DEVOPS%20ENGINEER&descSize=17&descAlignY=58&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Aspiring+DevOps+Engineer;Linux+%7C+AWS+%7C+Docker+%7C+CI%2FCD;Learning+Today%2C+Building+Tomorrow." />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Learning+DevOps+Step+by+Step;Building+Real+World+Practical+Skills;Linux+%7C+AWS+%7C+Docker+%7C+Git" />
 
 <br/>
 
 <a href="https://github.com/pratiknagrik">
-<img src="https://komarev.com/ghpvc/?username=pratiknagrik&label=PROFILE+VIEWS&color=0284C7&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=pratiknagrik&style=for-the-badge&color=0284C7&label=PROFILE+VIEWS" />
 </a>
 
 </div>
 
 ---
 
-<!-- ================= ABOUT ME ================= -->
-
-<h2 align="center">⚡ ABOUT ME</h2>
-
-<img align="right" alt="Coding" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
-
-```yaml
-Name: Pratik Nagrik
-Role: Aspiring DevOps Engineer
-Education: B.Sc. Computer Science
-Internship: CloudBlitz
-
-Interests:
-  - Linux Administration
-  - AWS Cloud Computing
-  - Docker & Containers
-  - CI/CD Automation
-  - Infrastructure as Code
-
-Goal: Become a Skilled DevOps Engineer
-```
-
-- 🎓 Computer Science Graduate
-- 💼 Currently pursuing an internship at **CloudBlitz**
-- 🐧 Learning Linux and server administration
-- ☁️ Exploring AWS cloud infrastructure
-- 🐳 Practicing Docker and containerization
-- 🔧 Building hands-on projects and practical skills
-- 🎯 Focused on automation and cloud technologies
-
-<br clear="right"/>
-
----
-
-<!-- ================= TECH STACK ================= -->
-
-<h2 align="center">🛠️ TECHNOLOGY STACK</h2>
-
-<h3 align="center">Operating Systems</h3>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,windows" />
-</p>
-
-<h3 align="center">Cloud & DevOps</h3>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,jenkins,kubernetes,terraform,ansible" />
-</p>
-
-<h3 align="center">Programming & Build Tools</h3>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=bash,python,java,maven,gradle" />
-</p>
-
-<h3 align="center">Web Servers</h3>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=nginx,apache" />
-</p>
-
----
-
-<!-- ================= LEARNING ================= -->
-
-<h2 align="center">📚 CURRENTLY LEARNING</h2>
+<h2 align="center">👨‍💻 WHO AM I?</h2>
 
 <div align="center">
 
-| Technology | Learning Focus |
-|:---:|:---|
-| 🐧 Linux | Administration & Shell Scripting |
-| ☁️ AWS | Cloud Infrastructure & Services |
-| 🐳 Docker | Images, Containers & Networks |
-| ⚙️ Jenkins | CI/CD Pipelines |
-| ☸️ Kubernetes | Container Orchestration |
-| 🏗️ Terraform | Infrastructure as Code |
-| 🔧 Ansible | Configuration Management |
+**Hello! I'm Pratik Nagrik.**
+
+A Computer Science graduate, currently pursuing my journey in DevOps and Cloud Computing.
+
+I believe in learning by doing, building practical projects, making mistakes and improving every day.
+
+</div>
+
+<br/>
+
+<table>
+<tr>
+<td width="50%">
+
+### 🎯 My Journey
+
+- 🎓 B.Sc. Computer Science Graduate
+- 💼 Intern at CloudBlitz
+- 🐧 Practicing Linux
+- ☁️ Exploring AWS
+- 🐳 Working with Docker
+- 🔧 Practicing Git & GitHub
+
+</td>
+<td width="50%">
+
+### 🚀 My Goal
+
+- Build strong DevOps fundamentals
+- Improve cloud computing skills
+- Practice real-world projects
+- Learn automation tools
+- Become a skilled DevOps Engineer
+
+</td>
+</tr>
+</table>
+
+---
+
+<h2 align="center">🛠️ TECHNOLOGIES I HAVE PRACTICED</h2>
+
+<div align="center">
+
+### 🐧 Operating Systems
+
+<img src="https://skillicons.dev/icons?i=linux,ubuntu" />
+
+### ☁️ Cloud Computing
+
+<img src="https://skillicons.dev/icons?i=aws" />
+
+### 🐳 Containers
+
+<img src="https://skillicons.dev/icons?i=docker" />
+
+### 🔧 Version Control
+
+<img src="https://skillicons.dev/icons?i=git,github" />
+
+### 🌐 Web Servers
+
+<img src="https://skillicons.dev/icons?i=nginx,apache" />
+
+### ⚙️ Build Tools
+
+<img src="https://skillicons.dev/icons?i=maven,gradle" />
 
 </div>
 
 ---
 
-<!-- ================= PROJECTS ================= -->
+<h2 align="center">💻 MY HANDS-ON PRACTICE</h2>
 
-<h2 align="center">🚀 HANDS-ON PROJECTS</h2>
+<table>
+<tr>
+<td width="50%">
+
+### 🐧 Linux
+- Basic Linux commands
+- File and directory management
+- Working with Linux servers
+- Practical work on Ubuntu
+
+</td>
+<td width="50%">
+
+### 🔧 Git & GitHub
+- Git initialization
+- Add, commit and push
+- Branching and merging
+- GitHub repositories
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🐳 Docker
+- Docker images
+- Container management
+- Docker Hub
+- Docker networking
+- Image backup and tagging
+
+</td>
+<td width="50%">
+
+### ☁️ AWS
+- VPC and subnets
+- Internet Gateway
+- NAT Gateway
+- Route Tables
+- S3 bucket and versioning
+- EC2 fundamentals
+
+</td>
+</tr>
+</table>
+
+---
+
+<h2 align="center">🚀 MY PROJECTS & PRACTICE</h2>
 
 <div align="center">
 
 <a href="https://github.com/pratiknagrik?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-MY%20PROJECTS-0284C7?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-0284C7?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
 
-I believe in learning by doing. I use practical exercises and projects to improve my skills in:
+I use GitHub to maintain my practice work, document my learning and improve my technical skills.
 
-- AWS infrastructure and cloud networking
-- Linux server administration
-- Docker image and container management
-- Git and GitHub version control
-- Web server configuration and deployment
+**Areas of practice:**
+- AWS cloud infrastructure
+- Docker containerization
+- Linux administration
+- Git and GitHub workflows
+- Web server configuration
 
 ---
 
-<!-- ================= GITHUB STATS ================= -->
-
-<h2 align="center">📊 GITHUB STATISTICS</h2>
+<h2 align="center">📈 MY GITHUB ACTIVITY</h2>
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=pratiknagrik&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=pratiknagrik&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=38BDF8" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratiknagrik&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=CBD5E1" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratiknagrik&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8" />
+
+<br/><br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=pratiknagrik&theme=tokyonight&hide_border=true&background=020617&ring=38BDF8&fire=38BDF8" />
+
+</div>
+
+---
+
+<h2 align="center">📚 WHAT'S NEXT?</h2>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Next%20Goal-Jenkins-0F172A?style=flat-square&logo=jenkins&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Next%20Goal-Kubernetes-0F172A?style=flat-square&logo=kubernetes&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Next%20Goal-Terraform-0F172A?style=flat-square&logo=terraform&logoColor=38BDF8" />
 
 <br/>
 
-<img width="85%" src="https://streak-stats.demolab.com?user=pratiknagrik&theme=tokyonight&hide_border=true&background=020617&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
+*One step at a time. One skill at a time.*
 
 </div>
 
 ---
-
-<!-- ================= CONTRIBUTIONS ================= -->
-
-<h2 align="center">🐍 CONTRIBUTION ACTIVITY</h2>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/pratiknagrik/pratiknagrik/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-
-</div>
-
----
-
-<!-- ================= CONNECT ================= -->
 
 <h2 align="center">🌐 CONNECT WITH ME</h2>
 
@@ -169,10 +212,10 @@ I believe in learning by doing. I use practical exercises and projects to improv
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:0F3B68,100:020617&height=120&section=footer" />
+### 💙 LEARN • PRACTICE • IMPROVE
 
-### 💙 LEARN • BUILD • AUTOMATE • REPEAT
+**"Not an expert yet. Just getting better every day."**
 
-**Thanks for visiting my profile!**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:0C4A6E,100:020617&height=110&section=footer" />
 
 </div>
