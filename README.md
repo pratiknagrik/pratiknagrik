@@ -1,23 +1,29 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:09090F,35:312E81,70:6D28D9,100:0EA5E9&text=PRATIK%20NAGRIK&fontSize=58&fontColor=FFFFFF&fontAlignY=45&desc=DEVOPS%20%7C%20CLOUD%20%7C%20AUTOMATION&descSize=17&descAlignY=65&animation=fadeIn"/>
+<!-- ANIMATED INFINITY HEADER -->
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+My+Future+in+DevOps;Learning+%7C+Practicing+%7C+Improving;Exploring+Cloud+Infrastructure;One+Step+Closer+Every+Day."/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080816,35:171044,70:312E81,100:080816&height=220&section=header&text=PRATIK%20NAGRIK&fontSize=64&fontColor=C4B5FD&fontAlignY=43&desc=DEVOPS%20%7C%20CLOUD%20%7C%20AUTOMATION&descSize=17&descColor=38BDF8&descAlignY=67"/>
 
-<br/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=27&duration=1800&pause=500&color=A78BFA&center=true&vCenter=true&width=650&lines=%E2%88%9E+PRATIK+NAGRIK+%E2%88%9E;%E2%88%9E+BUILD+WITHOUT+LIMITS+%E2%88%9E;%E2%88%9E+THINK+BEYOND+LIMITS+%E2%88%9E"/>
 
-<a href="https://github.com/pratiknagrik">
-<img src="https://img.shields.io/badge/GitHub-Explore_My_Work-111827?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<br/>
 
-<a href="https://www.linkedin.com/in/mr-pratik-nagrik-b05a9a329/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=600&lines=Learning+DevOps+Step+by+Step;Building+Cloud+Infrastructure;Linux+%7C+AWS+%7C+Docker+%7C+Git"/>
 
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=pratiknagrik&style=for-the-badge&color=7C3AED&label=PROFILE+VISITORS"/>
+
+<br/><br/>
+
+<a href="https://github.com/pratiknagrik">
+<img src="https://img.shields.io/badge/GITHUB-EXPLORE_MY_WORK-111827?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/mr-pratik-nagrik-b05a9a329/">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
 </div>
 
@@ -42,9 +48,9 @@ I believe in learning by doing — building practical environments, troubleshoot
 - 🎓 B.Sc. Computer Science Graduate
 - 💼 DevOps Intern at CloudBlitz
 - ☁️ Learning AWS Cloud Infrastructure
-- 🐧 Practicing Linux administration
-- 🐳 Exploring Docker and containerization
-- 🔧 Interested in automation and problem-solving
+- 🐧 Practicing Linux Administration
+- 🐳 Exploring Docker and Containers
+- 🔧 Interested in Automation
 - 🎯 Working towards becoming a DevOps Engineer
 
 </td>
@@ -57,7 +63,7 @@ I believe in learning by doing — building practical environments, troubleshoot
 
 <img src="https://img.shields.io/badge/FOCUS-DEVOPS-7C3AED?style=for-the-badge"/>
 
-<img src="https://img.shields.io/badge/MINDSET-ALWAYS_LEARNING-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MINDSET-INFINITY-0891B2?style=for-the-badge"/>
 
 </td>
 </tr>
@@ -69,7 +75,7 @@ I believe in learning by doing — building practical environments, troubleshoot
 
 # ⚡ TECHNOLOGY STACK
 
-<p><i>Technologies and tools I have practiced</i></p>
+<p><i>Tools and technologies I have practiced</i></p>
 
 <br/>
 
@@ -222,9 +228,11 @@ Practicing version control workflows.
 
 <div align="center">
 
-# 🌐 LET'S CONNECT
+# ♾️ INFINITE LEARNING
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=1600&pause=400&color=8B5CF6&center=true&vCenter=true&width=650&lines=%E2%88%9E+NEVER+STOP+LEARNING;%E2%88%9E+NEVER+STOP+BUILDING;%E2%88%9E+NEVER+STOP+IMPROVING"/>
+
+<br/><br/>
 
 <a href="https://github.com/pratiknagrik">
 <img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white"/>
@@ -236,17 +244,11 @@ Practicing version control workflows.
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,45:6D28D9,100:09090F&height=150&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,45:6D28D9,100:09090F&height=160&section=footer"/>
 
-<br/>
+<h2>∞ BUILD. LEARN. AUTOMATE. REPEAT. ∞</h2>
 
-<h2>BUILD. LEARN. AUTOMATE. REPEAT.</h2>
-
-<p><i>Learning every day. Building one step at a time.</i></p>
-
-<img src="https://img.shields.io/badge/OPEN_TO-OPPORTUNITIES-7C3AED?style=for-the-badge"/>
-
-<br/><br/>
+<p><i>Learning every day. Building without limits.</i></p>
 
 <sub>Thanks for visiting my profile!</sub>
 
