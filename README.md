@@ -1,221 +1,221 @@
 
+<!-- =============== THE RED MOON =============== -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0C4A6E,100:0284C7&height=210&section=header&text=PRATIK%20NAGRIK&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=ASPIRING%20DEVOPS%20ENGINEER&descSize=17&descAlignY=58&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,40:16090B,75:650E18,100:16090B&height=260&section=header&text=PRATIK%20NAGRIK&fontSize=54&fontColor=F5EEEE&fontAlignY=38&desc=THE%20WAY%20OF%20DEVOPS&descSize=17&descColor=E65A63&descAlignY=57&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Learning+DevOps+Step+by+Step;Building+Real+World+Practical+Skills;Linux+%7C+AWS+%7C+Docker+%7C+Git" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Courier+New&size=17&duration=3500&pause=1200&color=D94A55&center=true&vCenter=true&width=600&lines=DISCIPLINE+OVER+MOTIVATION;PRACTICE+OVER+PERFECTION;LEARNING+THE+ART+OF+DEVOPS" />
 
 <br/>
 
-<a href="https://github.com/pratiknagrik">
-<img src="https://komarev.com/ghpvc/?username=pratiknagrik&style=for-the-badge&color=0284C7&label=PROFILE+VIEWS" />
-</a>
-
-</div>
-
----
-
-<h2 align="center">👨‍💻 WHO AM I?</h2>
-
-<div align="center">
-
-**Hello! I'm Pratik Nagrik.**
-
-A Computer Science graduate, currently pursuing my journey in DevOps and Cloud Computing.
-
-I believe in learning by doing, building practical projects, making mistakes and improving every day.
+<img src="https://komarev.com/ghpvc/?username=pratiknagrik&style=flat-square&color=751923&label=VISITORS" />
 
 </div>
 
 <br/>
 
-<table>
-<tr>
-<td width="50%">
+<!-- =============== INTRODUCTION =============== -->
 
-### 🎯 My Journey
+<h2 align="center">01 &nbsp; / &nbsp; THE DEVELOPER</h2>
+
+<div align="center">
+
+### Hello, I'm Pratik Nagrik.
+
+**Computer Science Graduate | CloudBlitz Intern**
+
+Learning the art of DevOps through practical experience, experimentation and continuous improvement.
+
+</div>
+
+<br/>
 
 - 🎓 B.Sc. Computer Science Graduate
-- 💼 Intern at CloudBlitz
-- 🐧 Practicing Linux
-- ☁️ Exploring AWS
-- 🐳 Working with Docker
-- 🔧 Practicing Git & GitHub
+- 💼 Intern at **CloudBlitz**
+- 🐧 Practicing Linux and Ubuntu
+- ☁️ Exploring AWS infrastructure through hands-on labs
+- 🐳 Working with Docker and containers
+- 🔧 Practicing Git and GitHub workflows
 
-</td>
-<td width="50%">
-
-### 🚀 My Goal
-
-- Build strong DevOps fundamentals
-- Improve cloud computing skills
-- Practice real-world projects
-- Learn automation tools
-- Become a skilled DevOps Engineer
-
-</td>
-</tr>
-</table>
+<br/>
 
 ---
 
-<h2 align="center">🛠️ TECHNOLOGIES I HAVE PRACTICED</h2>
+<!-- =============== TECHNICAL ARSENAL =============== -->
 
-<div align="center">
+<h2 align="center">02 &nbsp; / &nbsp; THE ARSENAL</h2>
 
-### 🐧 Operating Systems
+<p align="center">
+<sub>TECHNOLOGIES I HAVE PRACTICED</sub>
+</p>
 
+<h3 align="center">01. SYSTEMS</h3>
+
+<p align="center">
 <img src="https://skillicons.dev/icons?i=linux,ubuntu" />
+</p>
 
-### ☁️ Cloud Computing
+<h3 align="center">02. CLOUD</h3>
 
+<p align="center">
 <img src="https://skillicons.dev/icons?i=aws" />
+</p>
 
-### 🐳 Containers
+<h3 align="center">03. CONTAINERS</h3>
 
+<p align="center">
 <img src="https://skillicons.dev/icons?i=docker" />
+</p>
 
-### 🔧 Version Control
+<h3 align="center">04. VERSION CONTROL</h3>
 
+<p align="center">
 <img src="https://skillicons.dev/icons?i=git,github" />
+</p>
 
-### 🌐 Web Servers
+<h3 align="center">05. WEB SERVERS</h3>
 
+<p align="center">
 <img src="https://skillicons.dev/icons?i=nginx,apache" />
+</p>
 
-### ⚙️ Build Tools
+<h3 align="center">06. BUILD TOOLS</h3>
 
+<p align="center">
 <img src="https://skillicons.dev/icons?i=maven,gradle" />
+</p>
 
-</div>
+<br/>
 
 ---
 
-<h2 align="center">💻 MY HANDS-ON PRACTICE</h2>
+<!-- =============== FIELD PRACTICE =============== -->
+
+<h2 align="center">03 &nbsp; / &nbsp; FIELD PRACTICE</h2>
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🐧 Linux
+### 🐧 Linux & Ubuntu
+
 - Basic Linux commands
 - File and directory management
-- Working with Linux servers
-- Practical work on Ubuntu
+- Working with Ubuntu servers
+- Command-line operations
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🔧 Git & GitHub
-- Git initialization
+
+- Repository initialization
 - Add, commit and push
 - Branching and merging
-- GitHub repositories
+- Restore and reset
+- GitHub repository management
 
 </td>
 </tr>
+
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🐳 Docker
-- Docker images
+
+- Docker images and containers
 - Container management
 - Docker Hub
 - Docker networking
-- Image backup and tagging
+- Image tagging and backup
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### ☁️ AWS
-- VPC and subnets
+
+- EC2 fundamentals
+- VPC and subnet configuration
 - Internet Gateway
 - NAT Gateway
 - Route Tables
 - S3 bucket and versioning
-- EC2 fundamentals
 
 </td>
 </tr>
 </table>
 
+<br/>
+
 ---
 
-<h2 align="center">🚀 MY PROJECTS & PRACTICE</h2>
+<!-- =============== PROJECTS =============== -->
+
+<h2 align="center">04 &nbsp; / &nbsp; THE WORK</h2>
 
 <div align="center">
 
+**Every practical is a step forward.**
+
+I use GitHub to maintain my learning, practice repositories and technical work.
+
+<br/>
+
 <a href="https://github.com/pratiknagrik?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-0284C7?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-751923?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
 
-I use GitHub to maintain my practice work, document my learning and improve my technical skills.
-
-**Areas of practice:**
-- AWS cloud infrastructure
-- Docker containerization
-- Linux administration
-- Git and GitHub workflows
-- Web server configuration
+<br/>
 
 ---
 
-<h2 align="center">📈 MY GITHUB ACTIVITY</h2>
+<!-- =============== GITHUB RECORD =============== -->
+
+<h2 align="center">05 &nbsp; / &nbsp; GITHUB RECORD</h2>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=pratiknagrik&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=38BDF8" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=pratiknagrik&show_icons=true&hide_border=true&bg_color=090909&title_color=E65A63&icon_color=E65A63&text_color=DDCFCF" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratiknagrik&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratiknagrik&layout=compact&hide_border=true&bg_color=090909&title_color=E65A63&text_color=DDCFCF" />
 
 <br/><br/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=pratiknagrik&theme=tokyonight&hide_border=true&background=020617&ring=38BDF8&fire=38BDF8" />
+<img width="80%" src="https://streak-stats.demolab.com?user=pratiknagrik&hide_border=true&background=090909&ring=E65A63&fire=E65A63&currStreakLabel=E65A63&sideLabels=DDCFCF&dates=999999" />
 
 </div>
-
----
-
-<h2 align="center">📚 WHAT'S NEXT?</h2>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Next%20Goal-Jenkins-0F172A?style=flat-square&logo=jenkins&logoColor=38BDF8" />
-<img src="https://img.shields.io/badge/Next%20Goal-Kubernetes-0F172A?style=flat-square&logo=kubernetes&logoColor=38BDF8" />
-<img src="https://img.shields.io/badge/Next%20Goal-Terraform-0F172A?style=flat-square&logo=terraform&logoColor=38BDF8" />
 
 <br/>
 
-*One step at a time. One skill at a time.*
-
-</div>
-
 ---
 
-<h2 align="center">🌐 CONNECT WITH ME</h2>
+<!-- =============== CONTACT =============== -->
+
+<h2 align="center">06 &nbsp; / &nbsp; THE CONNECTION</h2>
 
 <div align="center">
-
-<a href="https://www.linkedin.com/in/mr-pratik-nagrik-b05a9a329/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
 
 <a href="https://github.com/pratiknagrik">
-<img src="https://img.shields.io/badge/GitHub-Follow-161B22?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-171112?style=for-the-badge&logo=github&logoColor=E65A63" />
 </a>
 
-</div>
+<a href="https://www.linkedin.com/in/mr-pratik-nagrik-b05a9a329/">
+<img src="https://img.shields.io/badge/LINKEDIN-171112?style=for-the-badge&logo=linkedin&logoColor=E65A63" />
+</a>
 
-<br/>
+<br/><br/>
 
-<div align="center">
+<sub>THE JOURNEY IS STILL IN PROGRESS.</sub>
 
-### 💙 LEARN • PRACTICE • IMPROVE
+<h3>静かに学び、着実に進む。</h3>
 
-**"Not an expert yet. Just getting better every day."**
+<sub>LEARN QUIETLY. MOVE FORWARD CONSISTENTLY.</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:0C4A6E,100:020617&height=110&section=footer" />
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:650E18,50:16090B,100:050505&height=130&section=footer" />
 
 </div>
