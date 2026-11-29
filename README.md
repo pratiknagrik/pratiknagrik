@@ -1,15 +1,14 @@
 
 <div align="center">
 
-<!-- ANIMATED INFINITY HEADER -->
+<!-- INFINITY BACKGROUND + NAME -->
+<picture>
+  <img width="100%" src="YOUR_INFINITY_GIF_URL" alt="Animated infinity background"/>
+</picture>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080816,35:171044,70:312E81,100:080816&height=220&section=header&text=PRATIK%20NAGRIK&fontSize=64&fontColor=C4B5FD&fontAlignY=43&desc=DEVOPS%20%7C%20CLOUD%20%7C%20AUTOMATION&descSize=17&descColor=38BDF8&descAlignY=67"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=125&text=PRATIK%20NAGRIK&fontSize=68&fontColor=E9D5FF&fontAlignY=55&desc=DEVOPS%20%7C%20CLOUD%20%7C%20INFRASTRUCTURE&descSize=17&descColor=38BDF8&descAlignY=90"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=27&duration=1800&pause=500&color=A78BFA&center=true&vCenter=true&width=650&lines=%E2%88%9E+PRATIK+NAGRIK+%E2%88%9E;%E2%88%9E+BUILD+WITHOUT+LIMITS+%E2%88%9E;%E2%88%9E+THINK+BEYOND+LIMITS+%E2%88%9E"/>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=600&lines=Learning+DevOps+Step+by+Step;Building+Cloud+Infrastructure;Linux+%7C+AWS+%7C+Docker+%7C+Git"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2500&pause=800&color=A78BFA&center=true&vCenter=true&width=650&lines=Learning+DevOps+Step+by+Step;Building+Cloud+Infrastructure;Linux+%7C+AWS+%7C+Docker+%7C+Git"/>
 
 <br/><br/>
 
@@ -50,11 +49,10 @@ I believe in learning by doing — building practical environments, troubleshoot
 - ☁️ Learning AWS Cloud Infrastructure
 - 🐧 Practicing Linux Administration
 - 🐳 Exploring Docker and Containers
-- 🔧 Interested in Automation
+- 🔧 Interested in problem-solving
 - 🎯 Working towards becoming a DevOps Engineer
 
 </td>
-
 <td width="40%" align="center" valign="middle">
 
 <img src="https://skillicons.dev/icons?i=linux,ubuntu,aws,docker,git,github,nginx,apache,maven,gradle&perline=2"/>
@@ -76,8 +74,6 @@ I believe in learning by doing — building practical environments, troubleshoot
 # ⚡ TECHNOLOGY STACK
 
 <p><i>Tools and technologies I have practiced</i></p>
-
-<br/>
 
 <img src="https://skillicons.dev/icons?i=linux,ubuntu,aws,docker,git,github,nginx,apache,maven,gradle&perline=5"/>
 
@@ -130,7 +126,6 @@ A hands-on e-commerce infrastructure practice project.
 - S3 backup bucket with versioning
 
 </td>
-
 <td width="50%" valign="top">
 
 ### 🐳 Docker Practice Labs
@@ -147,7 +142,6 @@ Practical container management exercises.
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
@@ -163,7 +157,6 @@ Building command-line confidence through regular practice.
 - Basic troubleshooting
 
 </td>
-
 <td width="50%" valign="top">
 
 ### 🔀 Git & GitHub Labs
@@ -206,7 +199,7 @@ Practicing version control workflows.
 
 # 🎯 CURRENT LEARNING
 
-<p><i>Expanding my knowledge of DevOps tools and automation</i></p>
+<p><i>Expanding my knowledge of DevOps tools</i></p>
 
 <br/>
 
@@ -246,7 +239,7 @@ Practicing version control workflows.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,45:6D28D9,100:09090F&height=160&section=footer"/>
 
-<h2>∞ BUILD. LEARN. AUTOMATE. REPEAT. ∞</h2>
+<h2>∞ BUILD. LEARN. IMPROVE. ∞</h2>
 
 <p><i>Learning every day. Building without limits.</i></p>
 
